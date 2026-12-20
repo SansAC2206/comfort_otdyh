@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="ComfortOtdyh ER generator" version="24.1.0" type="device" compressed="false">
+  <diagram id="comfort-otdyh-db-schema" name="КомфортОтдых DB Schema">
+    <mxGraphModel dx="1234" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="920" pageHeight="760" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Схема базы данных «КомфортОтдых»" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontStyle=1;fontColor=#1A237E;" vertex="1" parent="1">
+          <mxGeometry x="40" y="12" width="800" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-countries" value="countries" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;fontSize=13;html=1;strokeColor=#6c8ebf;fillColor=#dae8fc;strokeWidth=2;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="40" y="70" width="380" height="186" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-countries-row0" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" vertex="1" parent="tbl-countries">
+          <mxGeometry y="30" width="380" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-countries-row0-name" value="id (PK)" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=11;fontStyle=1;fontColor=#1a1a1a;" vertex="1" parent="tbl-countries-row0">
+          <mxGeometry width="140" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-countries-row0-type" value="INTEGER, AUTOINCREMENT" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=10;fontColor=#4d4d4d;" vertex="1" parent="tbl-countries-row0">
+          <mxGeometry x="140" width="240" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-countries-row1" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" vertex="1" parent="tbl-countries">
+          <mxGeometry y="56" width="380" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-countries-row1-name" value="name" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=11;fontStyle=0;fontColor=#1a1a1a;" vertex="1" parent="tbl-countries-row1">
+          <mxGeometry width="140" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-countries-row1-type" value="VARCHAR, UNIQUE, NOT NULL" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=10;fontColor=#4d4d4d;" vertex="1" parent="tbl-countries-row1">
+          <mxGeometry x="140" width="240" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-countries-row2" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" vertex="1" parent="tbl-countries">
+          <mxGeometry y="82" width="380" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-countries-row2-name" value="iso_code" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=11;fontStyle=0;fontColor=#1a1a1a;" vertex="1" parent="tbl-countries-row2">
+          <mxGeometry width="140" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-countries-row2-type" value="VARCHAR(2), NOT NULL" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=10;fontColor=#4d4d4d;" vertex="1" parent="tbl-countries-row2">
+          <mxGeometry x="140" width="240" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-countries-row3" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" vertex="1" parent="tbl-countries">
+          <mxGeometry y="108" width="380" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-countries-row3-name" value="visa_required" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=11;fontStyle=0;fontColor=#1a1a1a;" vertex="1" parent="tbl-countries-row3">
+          <mxGeometry width="140" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-countries-row3-type" value="BOOLEAN, DEFAULT false" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=10;fontColor=#4d4d4d;" vertex="1" parent="tbl-countries-row3">
+          <mxGeometry x="140" width="240" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-countries-row4" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" vertex="1" parent="tbl-countries">
+          <mxGeometry y="134" width="380" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-countries-row4-name" value="description" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=11;fontStyle=0;fontColor=#1a1a1a;" vertex="1" parent="tbl-countries-row4">
+          <mxGeometry width="140" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-countries-row4-type" value="TEXT, NULL" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=10;fontColor=#4d4d4d;" vertex="1" parent="tbl-countries-row4">
+          <mxGeometry x="140" width="240" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-countries-row5" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" vertex="1" parent="tbl-countries">
+          <mxGeometry y="160" width="380" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-countries-row5-name" value="created_at" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=11;fontStyle=0;fontColor=#1a1a1a;" vertex="1" parent="tbl-countries-row5">
+          <mxGeometry width="140" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-countries-row5-type" value="DATETIME, DEFAULT CURRENT_TIMESTAMP" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=10;fontColor=#4d4d4d;" vertex="1" parent="tbl-countries-row5">
+          <mxGeometry x="140" width="240" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-tours" value="tours" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;fontSize=13;html=1;strokeColor=#82b366;fillColor=#d5e8d4;strokeWidth=2;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="480" y="70" width="380" height="264" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-tours-row0" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" vertex="1" parent="tbl-tours">
+          <mxGeometry y="30" width="380" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-tours-row0-name" value="id (PK)" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=11;fontStyle=1;fontColor=#1a1a1a;" vertex="1" parent="tbl-tours-row0">
+          <mxGeometry width="140" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-tours-row0-type" value="INTEGER, AUTOINCREMENT" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=10;fontColor=#4d4d4d;" vertex="1" parent="tbl-tours-row0">
+          <mxGeometry x="140" width="240" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-tours-row1" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" vertex="1" parent="tbl-tours">
+          <mxGeometry y="56" width="380" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-tours-row1-name" value="title" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=11;fontStyle=0;fontColor=#1a1a1a;" vertex="1" parent="tbl-tours-row1">
+          <mxGeometry width="140" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-tours-row1-type" value="VARCHAR, NOT NULL" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=10;fontColor=#4d4d4d;" vertex="1" parent="tbl-tours-row1">
+          <mxGeometry x="140" width="240" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-tours-row2" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" vertex="1" parent="tbl-tours">
+          <mxGeometry y="82" width="380" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-tours-row2-name" value="country_id (FK)" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=11;fontStyle=0;fontColor=#1a1a1a;" vertex="1" parent="tbl-tours-row2">
+          <mxGeometry width="140" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-tours-row2-type" value="INTEGER, NOT NULL, ON DELETE CASCADE" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=10;fontColor=#4d4d4d;" vertex="1" parent="tbl-tours-row2">
+          <mxGeometry x="140" width="240" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-tours-row3" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" vertex="1" parent="tbl-tours">
+          <mxGeometry y="108" width="380" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-tours-row3-name" value="price" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=11;fontStyle=0;fontColor=#1a1a1a;" vertex="1" parent="tbl-tours-row3">
+          <mxGeometry width="140" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-tours-row3-type" value="FLOAT, NOT NULL" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=10;fontColor=#4d4d4d;" vertex="1" parent="tbl-tours-row3">
+          <mxGeometry x="140" width="240" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-tours-row4" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" vertex="1" parent="tbl-tours">
+          <mxGeometry y="134" width="380" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-tours-row4-name" value="duration_days" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=11;fontStyle=0;fontColor=#1a1a1a;" vertex="1" parent="tbl-tours-row4">
+          <mxGeometry width="140" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-tours-row4-type" value="INTEGER, NOT NULL" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=10;fontColor=#4d4d4d;" vertex="1" parent="tbl-tours-row4">
+          <mxGeometry x="140" width="240" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-tours-row5" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" vertex="1" parent="tbl-tours">
+          <mxGeometry y="160" width="380" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-tours-row5-name" value="hotel" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=11;fontStyle=0;fontColor=#1a1a1a;" vertex="1" parent="tbl-tours-row5">
+          <mxGeometry width="140" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-tours-row5-type" value="VARCHAR, NULL" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=10;fontColor=#4d4d4d;" vertex="1" parent="tbl-tours-row5">
+          <mxGeometry x="140" width="240" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-tours-row6" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" vertex="1" parent="tbl-tours">
+          <mxGeometry y="186" width="380" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-tours-row6-name" value="start_date" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=11;fontStyle=0;fontColor=#1a1a1a;" vertex="1" parent="tbl-tours-row6">
+          <mxGeometry width="140" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-tours-row6-type" value="DATE, NULL" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=10;fontColor=#4d4d4d;" vertex="1" parent="tbl-tours-row6">
+          <mxGeometry x="140" width="240" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-tours-row7" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" vertex="1" parent="tbl-tours">
+          <mxGeometry y="212" width="380" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-tours-row7-name" value="end_date" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=11;fontStyle=0;fontColor=#1a1a1a;" vertex="1" parent="tbl-tours-row7">
+          <mxGeometry width="140" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-tours-row7-type" value="DATE, NULL" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=10;fontColor=#4d4d4d;" vertex="1" parent="tbl-tours-row7">
+          <mxGeometry x="140" width="240" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-tours-row8" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" vertex="1" parent="tbl-tours">
+          <mxGeometry y="238" width="380" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-tours-row8-name" value="max_seats" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=11;fontStyle=0;fontColor=#1a1a1a;" vertex="1" parent="tbl-tours-row8">
+          <mxGeometry width="140" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-tours-row8-type" value="INTEGER, DEFAULT 20" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=10;fontColor=#4d4d4d;" vertex="1" parent="tbl-tours-row8">
+          <mxGeometry x="140" width="240" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-clients" value="clients" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;fontSize=13;html=1;strokeColor=#d79b00;fillColor=#ffe6cc;strokeWidth=2;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="40" y="420" width="380" height="186" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-clients-row0" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" vertex="1" parent="tbl-clients">
+          <mxGeometry y="30" width="380" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-clients-row0-name" value="id (PK)" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=11;fontStyle=1;fontColor=#1a1a1a;" vertex="1" parent="tbl-clients-row0">
+          <mxGeometry width="140" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-clients-row0-type" value="INTEGER, AUTOINCREMENT" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=10;fontColor=#4d4d4d;" vertex="1" parent="tbl-clients-row0">
+          <mxGeometry x="140" width="240" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-clients-row1" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" vertex="1" parent="tbl-clients">
+          <mxGeometry y="56" width="380" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-clients-row1-name" value="full_name" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=11;fontStyle=0;fontColor=#1a1a1a;" vertex="1" parent="tbl-clients-row1">
+          <mxGeometry width="140" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-clients-row1-type" value="VARCHAR, NOT NULL" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=10;fontColor=#4d4d4d;" vertex="1" parent="tbl-clients-row1">
+          <mxGeometry x="140" width="240" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-clients-row2" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" vertex="1" parent="tbl-clients">
+          <mxGeometry y="82" width="380" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-clients-row2-name" value="email (UQ)" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=11;fontStyle=0;fontColor=#1a1a1a;" vertex="1" parent="tbl-clients-row2">
+          <mxGeometry width="140" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-clients-row2-type" value="VARCHAR, UNIQUE, NOT NULL" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=10;fontColor=#4d4d4d;" vertex="1" parent="tbl-clients-row2">
+          <mxGeometry x="140" width="240" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-clients-row3" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" vertex="1" parent="tbl-clients">
+          <mxGeometry y="108" width="380" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-clients-row3-name" value="phone" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=11;fontStyle=0;fontColor=#1a1a1a;" vertex="1" parent="tbl-clients-row3">
+          <mxGeometry width="140" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-clients-row3-type" value="VARCHAR, NULL" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=10;fontColor=#4d4d4d;" vertex="1" parent="tbl-clients-row3">
+          <mxGeometry x="140" width="240" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-clients-row4" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" vertex="1" parent="tbl-clients">
+          <mxGeometry y="134" width="380" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-clients-row4-name" value="passport_number" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=11;fontStyle=0;fontColor=#1a1a1a;" vertex="1" parent="tbl-clients-row4">
+          <mxGeometry width="140" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-clients-row4-type" value="VARCHAR, NULL" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=10;fontColor=#4d4d4d;" vertex="1" parent="tbl-clients-row4">
+          <mxGeometry x="140" width="240" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-clients-row5" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" vertex="1" parent="tbl-clients">
+          <mxGeometry y="160" width="380" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-clients-row5-name" value="birth_date" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=11;fontStyle=0;fontColor=#1a1a1a;" vertex="1" parent="tbl-clients-row5">
+          <mxGeometry width="140" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-clients-row5-type" value="DATE, NULL" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=10;fontColor=#4d4d4d;" vertex="1" parent="tbl-clients-row5">
+          <mxGeometry x="140" width="240" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-bookings" value="bookings" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;fontSize=13;html=1;strokeColor=#b85450;fillColor=#f8cecc;strokeWidth=2;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="480" y="420" width="380" height="186" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-bookings-row0" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" vertex="1" parent="tbl-bookings">
+          <mxGeometry y="30" width="380" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-bookings-row0-name" value="id (PK)" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=11;fontStyle=1;fontColor=#1a1a1a;" vertex="1" parent="tbl-bookings-row0">
+          <mxGeometry width="140" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-bookings-row0-type" value="INTEGER, AUTOINCREMENT" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=10;fontColor=#4d4d4d;" vertex="1" parent="tbl-bookings-row0">
+          <mxGeometry x="140" width="240" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-bookings-row1" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" vertex="1" parent="tbl-bookings">
+          <mxGeometry y="56" width="380" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-bookings-row1-name" value="client_id (FK)" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=11;fontStyle=0;fontColor=#1a1a1a;" vertex="1" parent="tbl-bookings-row1">
+          <mxGeometry width="140" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-bookings-row1-type" value="INTEGER, NOT NULL → clients.id" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=10;fontColor=#4d4d4d;" vertex="1" parent="tbl-bookings-row1">
+          <mxGeometry x="140" width="240" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-bookings-row2" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" vertex="1" parent="tbl-bookings">
+          <mxGeometry y="82" width="380" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-bookings-row2-name" value="tour_id (FK)" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=11;fontStyle=0;fontColor=#1a1a1a;" vertex="1" parent="tbl-bookings-row2">
+          <mxGeometry width="140" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-bookings-row2-type" value="INTEGER, NOT NULL → tours.id" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=10;fontColor=#4d4d4d;" vertex="1" parent="tbl-bookings-row2">
+          <mxGeometry x="140" width="240" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-bookings-row3" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" vertex="1" parent="tbl-bookings">
+          <mxGeometry y="108" width="380" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-bookings-row3-name" value="seats" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=11;fontStyle=0;fontColor=#1a1a1a;" vertex="1" parent="tbl-bookings-row3">
+          <mxGeometry width="140" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-bookings-row3-type" value="INTEGER, DEFAULT 1" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=10;fontColor=#4d4d4d;" vertex="1" parent="tbl-bookings-row3">
+          <mxGeometry x="140" width="240" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-bookings-row4" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" vertex="1" parent="tbl-bookings">
+          <mxGeometry y="134" width="380" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-bookings-row4-name" value="status" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=11;fontStyle=0;fontColor=#1a1a1a;" vertex="1" parent="tbl-bookings-row4">
+          <mxGeometry width="140" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-bookings-row4-type" value="VARCHAR, DEFAULT 'active'" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=10;fontColor=#4d4d4d;" vertex="1" parent="tbl-bookings-row4">
+          <mxGeometry x="140" width="240" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-bookings-row5" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" vertex="1" parent="tbl-bookings">
+          <mxGeometry y="160" width="380" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-bookings-row5-name" value="booking_date" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=11;fontStyle=0;fontColor=#1a1a1a;" vertex="1" parent="tbl-bookings-row5">
+          <mxGeometry width="140" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl-bookings-row5-type" value="DATETIME, DEFAULT CURRENT_TIMESTAMP" style="shape=partialRectangle;connectable=0;fillColor=#ffffff;top=0;left=0;bottom=0;right=0;overflow=hidden;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=10;fontColor=#4d4d4d;" vertex="1" parent="tbl-bookings-row5">
+          <mxGeometry x="140" width="240" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-countries-tours" value="" style="edgeStyle=entityRelationEdgeStyle;rounded=0;html=1;startArrow=ERone;endArrow=ERzeroToMany;startFill=0;endFill=0;strokeWidth=2;strokeColor=#1A237E;fontSize=12;exitX=1;exitY=0.2312;exitDx=0;exitDy=0;entryX=0;entryY=0.3598;entryDx=0;entryDy=0;" edge="1" parent="1" source="tbl-countries" target="tbl-tours">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-countries-tours-one" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=13;fontStyle=1;fontColor=#1A237E;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="rel-countries-tours">
+          <mxGeometry x="-0.75" relative="1" as="geometry">
+            <mxPoint x="-16" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel-countries-tours-many" value="*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=13;fontStyle=1;fontColor=#1A237E;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="rel-countries-tours">
+          <mxGeometry x="0.75" relative="1" as="geometry">
+            <mxPoint x="-16" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel-clients-bookings" value="" style="edgeStyle=entityRelationEdgeStyle;rounded=0;html=1;startArrow=ERone;endArrow=ERzeroToMany;startFill=0;endFill=0;strokeWidth=2;strokeColor=#1A237E;fontSize=12;exitX=1;exitY=0.2312;exitDx=0;exitDy=0;entryX=0;entryY=0.3710;entryDx=0;entryDy=0;" edge="1" parent="1" source="tbl-clients" target="tbl-bookings">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-clients-bookings-one" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=13;fontStyle=1;fontColor=#1A237E;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="rel-clients-bookings">
+          <mxGeometry x="-0.75" relative="1" as="geometry">
+            <mxPoint x="-16" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel-clients-bookings-many" value="*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=13;fontStyle=1;fontColor=#1A237E;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="rel-clients-bookings">
+          <mxGeometry x="0.75" relative="1" as="geometry">
+            <mxPoint x="-16" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel-tours-bookings" value="" style="edgeStyle=entityRelationEdgeStyle;rounded=0;html=1;startArrow=ERone;endArrow=ERzeroToMany;startFill=0;endFill=0;strokeWidth=2;strokeColor=#1A237E;fontSize=12;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="tbl-tours" target="tbl-bookings">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-tours-bookings-one" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=13;fontStyle=1;fontColor=#1A237E;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="rel-tours-bookings">
+          <mxGeometry x="-0.75" relative="1" as="geometry">
+            <mxPoint x="0" y="22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel-tours-bookings-many" value="*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=13;fontStyle=1;fontColor=#1A237E;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="rel-tours-bookings">
+          <mxGeometry x="0.75" relative="1" as="geometry">
+            <mxPoint x="0" y="22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="note" value="Связи (1 : *):&amp;nbsp;&amp;nbsp;countries.id → tours.country_id (ON DELETE CASCADE)&amp;nbsp;&amp;nbsp;·&amp;nbsp;&amp;nbsp;clients.id → bookings.client_id&amp;nbsp;&amp;nbsp;·&amp;nbsp;&amp;nbsp;tours.id → bookings.tour_id&lt;br&gt;bookings.status — CHECK (status IN ('active', 'cancelled', 'completed')), DEFAULT 'active'&amp;nbsp;&amp;nbsp;·&amp;nbsp;&amp;nbsp;bookings.seats — DEFAULT 1&amp;nbsp;&amp;nbsp;·&amp;nbsp;&amp;nbsp;SQLite / SQLAlchemy / FastAPI" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=12;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="40" y="640" width="800" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

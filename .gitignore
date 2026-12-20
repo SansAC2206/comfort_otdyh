@@ -1,0 +1,27 @@
+# Виртуальные окружения
+venv/
+.venv/
+env/
+
+# Байт-код Python и кеши
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Кеш pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Локальные базы данных SQLite
+*.db
+*.sqlite3
+
+# Переменные окружения с секретами
+.env
+
+# IDE и ОС
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
